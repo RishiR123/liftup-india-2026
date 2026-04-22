@@ -1,5 +1,7 @@
 # LiftUp India 2026
 
+![LiftUp India logo](assets/logo.svg)
+
 LiftUp India 2026 — a student-focused program and open repository for notes, learning resources, and community contributions.
 
 Mission
